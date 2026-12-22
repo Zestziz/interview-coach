@@ -1,0 +1,16 @@
+# Environment files and credentials
+.env
+.env.*
+!.env.example
+Backend/.env
+Frontend/.env
+Frontend/.env.*
+!Frontend/.env.example
+
+# Dependencies and generated files
+**/node_modules/
+Frontend/dist/
+
+# Logs and local tooling
+*.log
+.DS_Store
